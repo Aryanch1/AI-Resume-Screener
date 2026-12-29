@@ -1,0 +1,9 @@
+Demo Candidate B (fictional)
+Summary
+Full stack developer with 3 years of experience.
+Experience
+React and TypeScript web apps backed by Node.js and PostgreSQL.
+REST API design, Docker deployments, Git based workflows, Agile teams.
+Some Python scripting for data cleanup with Pandas.
+Education
+Bachelor's degree in Information Systems.

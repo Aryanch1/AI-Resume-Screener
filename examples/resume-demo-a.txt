@@ -1,0 +1,11 @@
+Demo Candidate A (fictional)
+Summary
+AI Engineer with 5 years building LLM products in Python.
+Experience
+Built RAG pipelines with LangChain and Pinecone serving support search.
+Shipped FastAPI REST API services on AWS with Docker and Kubernetes.
+Worked with PostgreSQL, Redis and SQL daily. Machine Learning models in
+PyTorch. React and TypeScript dashboards. Unit Testing with pytest and
+CI/CD through GitHub Actions.
+Education
+Bachelor's degree in Computer Science.

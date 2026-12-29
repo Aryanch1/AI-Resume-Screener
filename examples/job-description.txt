@@ -1,0 +1,8 @@
+Senior AI Engineer
+We are hiring an AI Engineer to build LLM products with Python and FastAPI.
+You will design RAG pipelines with LangChain and Pinecone, ship REST API
+services on AWS with Docker and Kubernetes, and work with PostgreSQL and
+Redis. Machine Learning experience and strong SQL are required. React and
+TypeScript familiarity helps when partnering with the frontend team.
+Requirements: 4+ years of software experience. Bachelor's degree in
+Computer Science or a related field. Unit Testing and CI/CD experience.

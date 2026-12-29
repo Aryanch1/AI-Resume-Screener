@@ -1,0 +1,6 @@
+{
+  "weights": {"required_skills": 50, "keywords": 20, "experience": 20, "education": 10},
+  "thresholds": {"strong": 75, "moderate": 50},
+  "preferred_skills": ["Kubernetes", "Pinecone"],
+  "preferred_bonus_max": 5
+}
